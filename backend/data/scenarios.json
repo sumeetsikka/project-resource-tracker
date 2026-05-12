@@ -1,0 +1,44 @@
+[
+  {
+    "id": "scen-001-rampdown",
+    "name": "Cloud Migration: 2 Manager Ramp-Down",
+    "description": "Roll off 2 Managers from RU003 in Q1 FY27 to reduce variance",
+    "ru_id": "RU003",
+    "changes": [
+      {"type": "remove", "level": "4-Manager", "months": 6}
+    ],
+    "eac_before": 22000000,
+    "eac_after": 20100000,
+    "delta": -1900000,
+    "created_at": "2026-04-15T09:30:00",
+    "created_by": "Carol Singh"
+  },
+  {
+    "id": "scen-002-add-analyst",
+    "name": "Platform Mod: Add 3 Analysts",
+    "description": "Add 3 offshore Analysts to accelerate Build phase",
+    "ru_id": "RU001",
+    "changes": [
+      {"type": "add", "role": "Analyst", "level": "6-Analyst", "country": "IN", "hours_per_month": 160, "months": 9}
+    ],
+    "eac_before": 13500000,
+    "eac_after": 14250000,
+    "delta": 750000,
+    "created_at": "2026-04-18T14:12:00",
+    "created_by": "Alice Chen"
+  },
+  {
+    "id": "scen-003-rate-renegotiation",
+    "name": "Security: SC Rate Renegotiation",
+    "description": "Negotiate 8% rate reduction on subcontractor pool",
+    "ru_id": "RU002",
+    "changes": [
+      {"type": "rate_change", "new_rate_pct": -8, "months": 12}
+    ],
+    "eac_before": 9500000,
+    "eac_after": 8800000,
+    "delta": -700000,
+    "created_at": "2026-04-22T11:05:00",
+    "created_by": "Bob Thornton"
+  }
+]

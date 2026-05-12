@@ -1,0 +1,85 @@
+[
+  {
+    "id": "cm-001",
+    "ru_id": "RU001",
+    "month": "2026-04",
+    "author": "Alice Chen",
+    "text": "Burn rate is tracking 25% above plan this month. Recommend pulling forward 2 of the FY27 deliverables to absorb capacity, or initiate a roll-down conversation with the platform team.",
+    "timestamp": "2026-04-12T09:15:00",
+    "replies": [
+      {
+        "id": "rep-001-1",
+        "author": "Sarah Mitchell",
+        "text": "Agree with the roll-down. Can you draft the impact assessment and we can review at next steering?",
+        "timestamp": "2026-04-12T13:42:00"
+      },
+      {
+        "id": "rep-001-2",
+        "author": "Alice Chen",
+        "text": "On it — will share before Thursday.",
+        "timestamp": "2026-04-12T15:08:00"
+      }
+    ]
+  },
+  {
+    "id": "cm-002",
+    "ru_id": "RU001",
+    "month": "2026-03",
+    "author": "Marcus Reilly",
+    "text": "Build phase milestone 3 slipped by 2 weeks due to dependency on RU003 cloud foundations. Forecast adjusted accordingly.",
+    "timestamp": "2026-03-28T16:30:00",
+    "replies": []
+  },
+  {
+    "id": "cm-003",
+    "ru_id": "RU003",
+    "month": "2026-04",
+    "author": "Carol Singh",
+    "text": "Cloud Migration is now red. Root cause: 3 vacancies unfilled for >2 months and a major scope addition in February that wasn't fully baselined. Action plan being prepared for steering.",
+    "timestamp": "2026-04-08T10:00:00",
+    "replies": [
+      {
+        "id": "rep-003-1",
+        "author": "Sarah Mitchell",
+        "text": "Need this in writing before Tuesday's exec review. Include 3 mitigation options with cost/schedule trade-offs.",
+        "timestamp": "2026-04-08T11:22:00"
+      }
+    ]
+  },
+  {
+    "id": "cm-004",
+    "ru_id": "RU003",
+    "month": "2026-04",
+    "author": "Omar Hassan",
+    "text": "Vendor 1 confirmed they can't accelerate without 15% rate increase. Vendor 2 quote pending. Recommend evaluating both in parallel.",
+    "timestamp": "2026-04-19T14:50:00",
+    "replies": []
+  },
+  {
+    "id": "cm-005",
+    "ru_id": "RU002",
+    "month": "2026-04",
+    "author": "Bob Thornton",
+    "text": "Security Hardening on track. SOC2 Type II evidence collection 80% complete. Expecting clean audit in May.",
+    "timestamp": "2026-04-15T08:45:00",
+    "replies": []
+  },
+  {
+    "id": "cm-006",
+    "ru_id": "RU004",
+    "month": "2026-04",
+    "author": "Derek Walsh",
+    "text": "Data Pipeline running 8% under budget — driven by faster-than-planned automation rollout. Considering pulling forward 2 backlog items from Q3.",
+    "timestamp": "2026-04-20T15:20:00",
+    "replies": []
+  },
+  {
+    "id": "cm-007",
+    "ru_id": "RU005",
+    "month": "2026-04",
+    "author": "Eva Kowalski",
+    "text": "DevOps trending slightly amber due to two unplanned incident response engagements this month. Should normalize next month.",
+    "timestamp": "2026-04-22T11:30:00",
+    "replies": []
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "rt-frontend",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\npm.cmd",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "C:\\Users\\sumeet.sikka\\OneDrive - Accenture\\Accenture\\My Projects\\project-resource-tracker\\frontend",
+      "port": 3042
+    }
+  ]
+}
